@@ -2,8 +2,8 @@ cask "rclone" do
   version "1.0.0-beta.15"
   sha256 "ba57a8cb3b702a779e27adde27abd6ef92a7b5e205c8d84d0a0f16a6ebd41d93"
 
-  url "https://github.com/pigment-dev/rclone/releases/download/v#{version}/PigmentDev-rClone.dmg"
-  name "PigmentDev rClone"
+  url "https://github.com/blackswandevcom/rclone/releases/download/v#{version}/PigmentDev-rClone.dmg"
+  name "BlackSwanDev rClone"
   desc "Sync Mac folders with Google Drive, OneDrive, Dropbox, S3 and more, powered by rclone"
   homepage "https://pigment.dev/products/rclone/"
 
@@ -32,7 +32,7 @@ cask "rclone" do
   ]
 
   caveats <<~EOS
-    PigmentDev rClone is not signed with an Apple Developer ID yet.
+    BlackSwanDev rClone is not signed with an Apple Developer ID yet.
     If macOS says the app "is damaged" or "can't be opened", run:
 
       xattr -dr com.apple.quarantine "#{appdir}/PigmentDev rClone.app"

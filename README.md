@@ -1,9 +1,9 @@
-# Pigment Dev apps for Homebrew
+# BlackSwanDev apps for Homebrew
 
-Mac apps by [Pigment Dev](https://pigment.dev), installed with Homebrew casks.
+Mac apps by [BlackSwanDev](https://blackswandev.com), installed with Homebrew casks.
 
 ```sh
-brew install --cask pigment-dev/gui/rclone
+brew install --cask blackswandevcom/gui/rclone
 ```
 
 | Cask | App |
